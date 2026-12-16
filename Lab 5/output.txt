@@ -1,0 +1,8 @@
+Position: 1.00 1.00
+Position: 1.00 6.00
+Position: -2.00 6.00
+Position: -2.00 -3.00
+Position: -10.00 -3.00
+Position: -5.00 -3.00
+Position: 0.00 -3.00
+Position: 0.00 -2.00
